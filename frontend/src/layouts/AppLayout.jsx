@@ -14,6 +14,11 @@ function AppLayout() {
           <Outlet />
         </main>
       </div>
+      <footer className="project-footer">
+  Submitted by <strong>Aditi Tiwari</strong>
+  <span> | </span>
+  Roll No: <strong>2500320100076</strong>
+</footer>
     </div>
   );
 }
